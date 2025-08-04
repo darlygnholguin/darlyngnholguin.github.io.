@@ -1,0 +1,115 @@
+
+<html>
+<head>
+	<title>Formulario Eco-ladrillos</title>
+	<style>
+		body {
+			background-color: #f2f2f2;
+			font-family: Arial, sans-serif;
+		}
+
+		h2 {
+			text-align: center;
+			color: #333;
+			margin-top: 40px;
+		}
+
+		table {
+			background-color: #fff;
+			border-radius: 10px;
+			padding: 20px;
+			margin: auto;
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+			font-size: 16px;
+		}
+
+		td {
+			padding: 10px;
+		}
+
+		input[type="text"],
+		input[type="number"],
+		input[type="date"] {
+			width: 100%;
+			padding: 8px;
+			border: 1px solid #ccc;
+			border-radius: 5px;
+		}
+
+		input[type="submit"],
+		input[type="reset"] {
+			padding: 8px 16px;
+			margin: 5px;
+			border: none;
+			border-radius: 5px;
+			background-color: #4CAF50;
+			color: white;
+			cursor: pointer;
+		}
+
+		input[type="submit"]:hover,
+		input[type="reset"]:hover {
+			background-color: #45a049;
+		}
+
+		.imagen {
+			text-align: center;
+			margin-top: 20px;
+		}
+
+		.imagen img {
+			width: 400px;
+			border-radius: 10px;
+			box-shadow: 0 0 8px rgba(0,0,0,0.3);
+		}
+	</style>
+</head>
+<body>
+
+	<h2>Formulario Eco-ladrillos</h2>
+
+	<form>
+		<table>
+			<tr>
+				<td>Fecha de Producción:</td>
+				<td><input type="date" name="fecha"></td>
+			</tr>
+			<tr>
+				<td>Cantidad de ladrillos:</td>
+				<td><input type="number" name="cantidad"></td>
+			</tr>
+			<tr>
+				<td>Tipo de plástico:</td>
+				<td><input type="text" name="tipo"></td>
+			</tr>
+			<tr>
+				<td>Peso del plástico (kg):</td>
+				<td><input type="number" step="0.01" name="peso"></td>
+			</tr>
+			<tr>
+				<td>Color del ladrillo:</td>
+				<td><input type="text" name="color"></td>
+			</tr>
+			<tr>
+				<td>Responsable:</td>
+				<td><input type="text" name="responsable"></td>
+			</tr>
+			<tr>
+				<td>Costo aproximado ($):</td>
+				<td><input type="number" step="0.01" name="costo"></td>
+			</tr>
+			<tr>
+				<td colspan="2" align="center">
+					<input type="submit" value="Enviar">
+					<input type="reset" value="Limpiar">
+				</td>
+			</tr>
+		</table>
+	</form>
+
+	<div class="imagen">
+		<img src="imagen1.jpg" alt="Eco-ladrillos">
+	</div>
+
+</body>
+</html>
